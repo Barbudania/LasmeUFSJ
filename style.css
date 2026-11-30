@@ -419,6 +419,17 @@ h3{
   background: var(--panel-2);
 }
 
+.download-section .button[data-analytics-download]{
+  background: #a34f51;
+  border-color: #914548;
+  color: #fff;
+}
+
+.download-section .button[data-analytics-download]:hover{
+  background: #8d4143;
+  border-color: #7c393b;
+}
+
 .button.license-cta{
   color: var(--text);
   font-weight: 800;
